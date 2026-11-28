@@ -61,6 +61,7 @@ return {
       'make',
       'markdown',
       'markdown_inline',
+      'nix',
       'php',
       'php_only',
       'phpdoc',
