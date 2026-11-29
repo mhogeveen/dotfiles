@@ -82,7 +82,7 @@ return {
           'jsonls',
           'lua_ls',
           'marksman',
-	  'nix_ls',
+	  'nil_ls',
           'stylelint_lsp',
           'tailwindcss',
           'terraformls',
