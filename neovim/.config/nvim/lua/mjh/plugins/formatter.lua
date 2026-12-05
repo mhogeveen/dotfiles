@@ -30,6 +30,7 @@ return {
       rest = { 'kulala' },
       terraform = { 'terraform_fmt' },
       go = { 'gofmt' },
+      nix = { 'nixfmt' },
       ['*'] = { 'trim_newlines', 'trim_whitespace' },
     },
     format_on_save = {
